@@ -1,0 +1,153 @@
+body {
+    font-family: "VT323", monospace;
+    font-size: 22px;
+    background-color: #202020; /* Soft dark background */
+    color: #dfe6e9; /* Soft white text */
+    padding-bottom: 50px;
+    margin: 0;
+}
+
+/* Main layout wrapper to keep things centered */
+.main-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-top: 40px;
+}
+
+/* --- Custom Retro Components --- */
+
+/* Cards */
+.retro-card {
+    background-color: #2d3436;
+    border: 2px solid #ff7675; /* Love Pink Border */
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 4px 4px 0px rgba(0,0,0,0.3); /* Subtle shadow */
+    position: relative;
+}
+
+.text-center { text-align: center; }
+.title { color: #ff7675; margin-top: 0; }
+.title-label { color: #ff7675; font-size: 1.2em; margin-bottom: 15px; display: block; }
+.text-highlight { color: #ff7675; font-weight: bold; }
+
+/* Inputs */
+.retro-input {
+    width: 100%;
+    background-color: #1e2122;
+    border: 2px solid #636e72;
+    color: #fff;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 1em;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.retro-input:focus {
+    outline: none;
+    border-color: #ff7675;
+}
+
+/* Buttons */
+.retro-btn {
+    font-family: inherit;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.retro-btn:active { transform: translateY(2px); }
+
+.btn-primary { background-color: #ff7675; color: #2d3436; font-weight: bold; }
+.btn-primary:hover { background-color: #fab1a0; }
+
+.btn-danger { background-color: #d63031; }
+.btn-danger:hover { background-color: #ff7675; }
+
+.btn-warning { background-color: #fdcb6e; color: #2d3436; }
+.btn-warning:hover { background-color: #ffeaa7; }
+
+.btn-success { background-color: #00b894; }
+.btn-success:hover { background-color: #55efc4; }
+
+.btn-small { padding: 5px 10px; font-size: 0.8em; }
+.btn-icon { padding: 5px 10px; font-weight: bold; }
+
+/* Helper to space out buttons */
+.button-group > button {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* --- Chat Bubbles --- */
+.chat-bubble {
+    padding: 12px 18px;
+    border-radius: 12px;
+    max-width: 70%;
+    position: relative;
+    line-height: 1.4;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.bubble-left {
+    background-color: #dfe6e9; /* White/Grey */
+    color: #2d3436; /* Dark Text */
+    border-bottom-left-radius: 2px;
+}
+
+.bubble-right {
+    background-color: #ff7675; /* Pink */
+    color: #2d3436; /* Dark Text */
+    border-bottom-right-radius: 2px;
+}
+
+/* Custom Avatar Styling */
+.pixel-avatar {
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated; /* Critical for sharp 8-bit look */
+    margin: 0 15px; /* Add some space between avatar and bubble */
+}
+
+/* Sliding Sidebar */
+.save-sidebar {
+    position: fixed;
+    top: 20%;
+    right: 0;
+    width: 320px;
+    background-color: #212529;
+    border-left: 2px solid #ff7675;
+    border-top: 2px solid #ff7675;
+    border-bottom: 2px solid #ff7675;
+    padding: 20px;
+    transform: translateX(100%); /* Hidden by default */
+    transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+    z-index: 9999;
+}
+
+.save-sidebar.active {
+    transform: translateX(0); /* Slide in */
+}
+
+/* The Tab Button on the edge */
+.sidebar-toggle {
+    position: absolute;
+    left: -50px;
+    top: -2px; /* Align with top border */
+    width: 50px;
+    height: 50px;
+    border-radius: 0 !important;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

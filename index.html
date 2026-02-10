@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Player 2</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        
+        <!-- Header Section -->
+        <header>
+            <div class="retro-card text-center">
+                <h1 class="title">To My Wife</h1>
+                <p>Welcome to our 8-bit Love Story.</p>
+            </div>
+        </header>
+
+        <!-- Weather Section -->
+        <section>
+            <h3>☁️ Weather Check</h3>
+            <div class="retro-card" style="display: flex; justify-content: space-around; align-items: center;">
+                <!-- Husband Weather -->
+                <div id="weather-husband" style="width: 45%;">
+                    <p>Husband (USA)</p>
+                    <p>Loading...</p>
+                </div>
+                
+                <!-- Wife Weather -->
+                <div id="weather-wife" style="width: 45%;">
+                    <p>Wife (VN)</p>
+                    <p>Loading...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dialog Section -->
+        <section>
+            <h3>⭐ Our Chat</h3>
+            
+            <!-- We use a flex container here to align bubbles -->
+            <div style="display: flex; flex-direction: column; gap: 20px;" id="chat-history">
+                <!-- Chat history loads here via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Controls / Inputs -->
+        <section>
+            <div class="retro-card">
+                <p class="title-label">Send Affection</p>
+                
+                <div class="form-group">
+                    <label for="name_field">Leave a Note</label>
+                    <input type="text" id="name_field" class="retro-input" placeholder="Type something sweet...">
+                </div>
+
+                <div class="button-group" style="margin-top: 20px;">
+                    <button type="button" id="send_btn" class="retro-btn btn-primary">Send Love</button>
+                    <button type="button" id="reset_btn" class="retro-btn btn-danger">Clear</button>
+                    <button type="button" id="clear_chat_btn" class="retro-btn btn-warning">Clear Chat</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Sliding Save Sidebar -->
+    <div id="save-sidebar" class="save-sidebar">
+        <!-- The Tab Button -->
+        <button id="sidebar-toggle" class="retro-btn btn-primary sidebar-toggle">
+            <span>💾</span>
+        </button>
+        
+        <div class="sidebar-content">
+            <p class="title">Saved Stories</p>
+            <div class="form-group" style="margin-bottom: 10px;">
+                <input type="text" id="save_name" class="retro-input" placeholder="Name this chat...">
+            </div>
+            <button id="save_chat_btn" class="retro-btn btn-success" style="width: 100%;">Save Game</button>
+            
+            <p style="margin-top: 20px; margin-bottom: 10px;">Load Game:</p>
+            <ul id="saved_list" style="padding-left: 0; list-style: none;">
+                <!-- Saved items will appear here -->
+            </ul>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
